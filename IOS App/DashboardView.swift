@@ -5,8 +5,6 @@ struct DashboardView: View {
         List {
             Section {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("Dashboard")
-                        .font(.largeTitle.bold())
                     Text("Overview of your key metrics and shortcuts.")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)

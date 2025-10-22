@@ -130,7 +130,7 @@ struct HomeView: View {
                                     .foregroundStyle(.secondary)
                                 HStack {
                                     let price = productPrices[idx]
-                                    Text("$" + String(format: "%.2f", price))
+                                    Text("₹" + String(format: "%.2f", price))
                                         .font(.subheadline.bold())
                                     Spacer()
                                     Button {

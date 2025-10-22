@@ -2,55 +2,15 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        // 1. Use a NavigationStack for a standard iOS/macOS layout
-        NavigationStack {
-            // 2. Use a List for structured, scrollable content that looks professional
-            List {
-                // Featured/Hero Section
-                Section {
-                    VStack(alignment: .leading, spacing: 10) {
-                        Text("Welcome to")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
+        TabView {
+            HomeView()
+                .tabItem { Label("Home", systemImage: "house") }
 
-                        // The main title/logo for the app
-                        Text("Mega Zone")
-                            .font(.system(size: 44, weight: .bold, design: .rounded))
-                            .gradientForeground(colors: [.blue, .purple]) // A custom modifier for flair
+            CategoriesView()
+                .tabItem { Label("Categories", systemImage: "square.grid.2x2") }
 
-                        Text("Your daily dose of inspiration and productivity.")
-                            .font(.title3)
-                            .lineLimit(2)
-                    }
-                    .padding(.vertical, 10)
-                }
-                .listRowSeparator(.hidden) // Remove separators for a cleaner section look
-
-                // Quick Actions Section
-                Section("Quick Actions") {
-                    // Use a Label for a clean icon + text look
-                    Label("View Dashboard", systemImage: "square.grid.2x2")
-                    Label("Start New Project", systemImage: "plus.circle.fill")
-                        .foregroundStyle(.green)
-                    Label("Check Notifications", systemImage: "bell.badge")
-                }
-
-                // Content Section
-                Section("Your Content") {
-                    ForEach(0..<3) { item in
-                        HStack {
-                            Image(systemName: "folder.fill")
-                                .foregroundStyle(.orange)
-                            Text("Project Folder \(item + 1)")
-                            Spacer()
-                            Image(systemName: "chevron.right")
-                                .foregroundStyle(.tertiary)
-                        }
-                    }
-                }
-            }
-            .listStyle(.insetGrouped) // A modern list style
-            .navigationTitle("Home") // Set the navigation bar title
+            ProfileView()
+                .tabItem { Label("Profile", systemImage: "person") }
         }
     }
 }
