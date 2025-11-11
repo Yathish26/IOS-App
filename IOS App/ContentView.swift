@@ -4,13 +4,24 @@ struct ContentView: View {
     var body: some View {
         TabView {
             HomeView()
-                .tabItem { Label("Home", systemImage: "house") }
+                .tabItem {
+                    Label("Home", systemImage: "house")
+                }
 
-            CategoriesView()
-                .tabItem { Label("Categories", systemImage: "square.grid.2x2") }
+            StoresView()
+                .tabItem {
+                    Label("Stores", systemImage: "storefront")
+                }
+
+            OrdersView()
+                .tabItem {
+                    Label("Orders", systemImage: "list.bullet")
+                }
 
             ProfileView()
-                .tabItem { Label("Profile", systemImage: "person") }
+                .tabItem {
+                    Label("Profile", systemImage: "person")
+                }
         }
     }
 }
