@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		CE4398D62E8EE07A00765763 /* IOS App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "IOS App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE4398E72E8EE07C00765763 /* Sale.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = Sale.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +24,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE4398E62E8EE07C00765763 /* Lottie in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,12 +67,37 @@
 			);
 			name = "IOS App";
 			packageProductDependencies = (
+				CE4398E52E8EE07C00765763 /* Lottie */,
 			);
 			productName = "IOS App";
 			productReference = CE4398D62E8EE07A00765763 /* IOS App.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CE4398E42E8EE07C00765763 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CE4398E52E8EE07C00765763 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CE4398E42E8EE07C00765763 /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin PBXBuildFile section */
+		CE4398E62E8EE07C00765763 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = CE4398E52E8EE07C00765763 /* Lottie */; };
+		CE4398E82E8EE07C00765763 /* Sale.json in Resources */ = {isa = PBXBuildFile; fileRef = CE4398E72E8EE07C00765763 /* Sale.json */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXProject section */
 		CE4398CE2E8EE07A00765763 /* Project object */ = {
@@ -98,6 +125,9 @@
 			productRefGroup = CE4398D72E8EE07A00765763 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
+			packageReferences = (
+				CE4398E42E8EE07C00765763 /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
 			targets = (
 				CE4398D52E8EE07A00765763 /* IOS App */,
 			);
@@ -109,6 +139,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE4398E82E8EE07C00765763 /* Sale.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -251,6 +282,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 25B94M39V3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -282,6 +314,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 25B94M39V3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
